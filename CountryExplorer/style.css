@@ -1,0 +1,29 @@
+body{margin:0;font-family:'Arial',sans-serif;background:#0f172a;color:white;transition:0.3s;}
+.light{background:#f1f5f9;color:#111;}
+header{display:flex;justify-content:space-between;padding:20px;background:#020617;align-items:center;}
+.light header{background:#e2e8f0;}
+.menu button{margin-left:10px;padding:12px 22px;border:none;border-radius:10px;cursor:pointer;background:linear-gradient(135deg,#3b82f6,#06b6d4);color:white;font-weight:bold;box-shadow:0 4px 15px rgba(0,0,0,0.4);transition:0.3s;}
+.menu button:hover{transform:scale(1.1);box-shadow:0 6px 20px rgba(0,0,0,0.5);background:linear-gradient(135deg,#06b6d4,#3b82f6);}
+.light .menu button{background:linear-gradient(135deg,#60a5fa,#22d3ee);color:#111;}
+section{padding:40px;transition:0.3s;}
+.stats{display:flex;gap:20px;flex-wrap:wrap;}
+.statCard{background:#1e293b;padding:20px;border-radius:12px;width:200px;text-align:center;transition:0.3s;box-shadow:0 4px 15px rgba(0,0,0,0.3);}
+.light .statCard{background:white;color:#111;}
+.chartBox{width:600px;margin:auto;}
+input,select{padding:12px;margin:5px;border-radius:8px;border:none;outline:none;font-size:16px;}
+.light input, .light select{border:1px solid #ccc;}
+#suggestions{background:white;color:black;width:250px;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.2);}
+.suggestion{padding:10px;cursor:pointer;transition:0.2s;opacity:0;animation:fadeIn 0.3s forwards;}
+.suggestion:hover{background:#3b82f6;color:white;transform:scale(1.05);}
+.countryCard{margin-top:20px;background:#1e293b;padding:20px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.3);opacity:0;animation:fadeIn 0.5s forwards;}
+.countryCard:hover{transform:scale(1.05);box-shadow:0 8px 25px rgba(0,0,0,0.5);}
+.light .countryCard{background:white;color:#111;}
+.flag{width:100%;border-radius:12px;transition:0.3s;}
+.flag:hover{transform:scale(1.08);}
+#map{height:250px;margin-top:15px;border-radius:12px;}
+.compareCard{margin-top:20px;background:#1e293b;padding:20px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.3);}
+.light .compareCard{background:white;color:#111;}
+.compareChartBox{width:500px;margin:20px auto;}
+#compareExplanation{font-size:16px;transition:0.3s;margin-top:15px;text-align:center;font-style:italic;color:#f1f5f9;}
+.light #compareExplanation{color:#111;}
+@keyframes fadeIn{0%{opacity:0;transform:translateY(20px);}100%{opacity:1;transform:translateY(0);}}
